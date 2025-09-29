@@ -1,0 +1,180 @@
+[
+    
+	{
+		"name": "Bohemia",
+		"leaderName": "Wenceslaus",
+		"adjective": ["Bohemian"],
+		"outerColor": [71, 92, 158],
+		"innerColor": [233, 174, 65],
+
+
+		"startBias": ["Plains"],
+		"preferredVictoryType": "Domination",
+		"favoredReligion": "Christianity",
+
+		"startIntroPart1": "O, wise Wenceslaus, may your reign be glorious as the beauty of the shining sun over the Moravian meadows.",
+		"startIntroPart2": "May your people be gifted with wisdom, as they are with the sword. Good luck and farewell.",
+		
+		"introduction": "I am Wenceslaus, God's servant. I hope we will get along fine.",
+		"declaringWar": "May God have mercy on you, for I won't.",
+		"attacked": "I pity your people for the fool they have as a leader",
+		"afterPeace": "What do you ask of, heathen?",
+		"defeated": "May my people forgive me, oh, for I was defeated by a heathen.",
+
+		"neutralHello": "Zdravo",
+		"hateHello": "What do you desire, heathen?",
+
+		"tradeRequest": "This could be beneficial",
+		"neutralLetsHearIt": "Alright, continue then.",
+		"hateLetsHearIt": ["You again?", "Ok..talk."],
+		"neutralNo": ["We can't accept that", "Thank you, but no."],
+		"neutralYes": ["It was a pleasure doing business with you.", "Till next time"],
+		"hateNo": ["I despise your pitiful offers", "I cannot accept this, for you are such a disgrace to the world."],
+		"hateYes": ["We may not get along, heathen, but I have to accept this for the sake of my people.", "Seems beneficial for both sides."],
+
+		"uniqueName": "Divine Enlightement",
+		"uniques": ["When spreading religion to a city, gain [4] times the amount of followers of other religions as [Gold]"],
+
+		"cities": ["Praga", "Brno", "Ostrava", "Velegrad", "Olomouc", "Jihlava", "Zlin"]
+	
+	
+	
+	
+	
+	
+	}
+	
+	{
+		"name": "Hungary",
+		"leaderName": "Sigismund",
+		"adjective": ["Hungarian"],
+		"outerColor": [62, 138, 68],
+		"innerColor": [209, 44, 59],
+
+		"startBias": ["River"],
+		"preferredVictoryType": "Domination",
+		"favoredReligion": "Christianity",
+
+		"startIntroPart1": "Sigismund, may your rule be just and wise. Lead your people wisely, and surely the Pearl of the Danube will shine the brightest.",
+		"startIntroPart2": "The beauties of your land are known far and wide. Now it is upon you, to lead this great country once again. Farewell",
+		
+		"introduction": "I am Sigismund.",
+		"declaringWar": "Your people will suffer at the hands of my brothers",
+		"attacked": "HA! You think your mere army of pitiful fools can defeat me?",
+		"afterPeace": "What do you ask of, heathen?",
+		"defeated": "Curses! How could I lose to a fool?",
+
+		"neutralHello": "E?",
+		"hateHello": "What do you desire, heathen?",
+
+		"tradeRequest": "This could be beneficial",
+		"neutralLetsHearIt": "Alright, continue then.",
+		"hateLetsHearIt": ["You again?", "Ok..talk."],
+		"neutralNo": ["We can't accept that", "Thank you, but no."],
+		"neutralYes": ["It was a pleasure doing business with you.", "Till next time"],
+		"hateNo": ["I despise your pitiful offers", "I cannot accept this, for you are such a disgrace to the world."],
+		"hateYes": ["We may not get along, heathen, but I have to accept this for the sake of my people.", "Seems beneficial for both sides."],
+
+		"uniqueName": "Pearl of the Danube",
+		"uniques": [" +1 [Culture][+1 Food] from [River] tiles [in all cities]","Gain a free [Water Mill] [in all cities with a garrison]"],
+
+		"cities": ["Budim", "Pest", "Zlin", "Velegrad", "Olomouc", "Jihlava"]
+	
+	
+	
+	
+	
+	
+	}
+	
+	{
+		"name": "Serbia",
+		"leaderName": "Stefan Dusan",
+		"adjective": ["Serbian"],
+		"outerColor": [34, 48, 80],
+		"innerColor": [197, 105, 105],
+		"startBias": ["Plains"],
+		"preferredVictoryType": "Domination",
+		"favoredReligion": "Christianity",
+
+		"startIntroPart1": "O great leader Stefan, may your reign be marked by might and joy. Blessings upon you, God's servant.",
+		"startIntroPart2": "It is time to lead the Serbs once again. May you rise to glory and farewell.",
+		
+		"introduction": "Dusan's my name and I serve the Lord.",
+		"declaringWar": "I will destroy your lands.",
+		"attacked": "Very well then, If you think you've got what it takes to defeat Serbia.",
+		"afterPeace": "What do you ask of, heathen?",
+		"defeated": "Curses! How could I lose to a fool?",
+
+		"neutralHello": "E?",
+		"hateHello": "What do you desire, heathen?",
+
+		"tradeRequest": "This could be beneficial",
+		"neutralLetsHearIt": "Alright, continue then.",
+		"hateLetsHearIt": ["You again?", "Ok..talk."],
+		"neutralNo": ["We can't accept that", "Thank you, but no."],
+		"neutralYes": ["It was a pleasure doing business with you.", "Till next time"],
+		"hateNo": ["I despise your pitiful offers", "I cannot accept this, for you are such a disgrace to the world."],
+		"hateYes": ["We may not get along, heathen, but I have to accept this for the sake of my people.", "Seems beneficial for both sides."],
+
+		"uniqueName": "Legacy of the Nemanjic",
+		"uniques": ["Provides a [Shrine] in your first [3] cities for free","May choose [1] additional [Founder] beliefs when [founding] a religion"],
+
+		"cities": ["Belgrad", "Nish", "Prizren", "Pirot", "Cacak", "Pazar", "Jagodina"]
+	
+	
+	
+	
+	
+	
+	}
+	
+
+
+
+	
+	
+	{
+		"name": "Italy",
+		"leaderName": "Lorenzo De Medici",
+		"adjective": ["Italian"],
+		"outerColor": [161, 58, 58],
+		"innerColor": [255,255,255],
+
+
+		"startBias": ["Plains","River"],
+		"preferredVictoryType": "Cultural",
+		"favoredReligion": "Christianity",
+
+		"startIntroPart1": "O, noble Lorenzo, of the house of De Medici.",
+		"startIntroPart2": "Your people shall prosper under your wisely rule, and once again shall the Sun of enlgihtnement cast its shadows on towards the sky of Italian renaissance.",
+		
+		"introduction": "I am Lorenzo,patron of artists and humanists. I hope we will get along fine.",
+		"declaringWar": "May God have mercy on you, for I won't.",
+		"attacked": "I pity your people for the fool they have as a leader",
+		"afterPeace": "What do you ask of, heathen?",
+		"defeated": "May my people forgive me, oh, for I was defeated by a heathen.",
+
+		"neutralHello": "Si?",
+		"hateHello": "What do you desire, heathen?",
+
+		"tradeRequest": "This could be beneficial",
+		"neutralLetsHearIt": "Alright, continue then.",
+		"hateLetsHearIt": ["You again?", "Ok..talk."],
+		"neutralNo": ["We can't accept that", "Thank you, but no."],
+		"neutralYes": ["It was a pleasure doing business with you.", "Till next time"],
+		"hateNo": ["I despise your pitiful offers", "I cannot accept this, for you are such a disgrace to the world."],
+		"hateYes": ["We may not get along, heathen, but I have to accept this for the sake of my people.", "Seems beneficial for both sides."],
+
+		"uniqueName": "Home of the Renaissance",
+		"uniques": ["Science gained from research agreements [+100]%","[+2 Culture] from all [Science] buildings"]
+
+		"cities": ["Florence","Pisa","Rome","Napoli", "Genoa","Palermo"]
+	
+	
+	
+	
+	
+	
+	}
+]

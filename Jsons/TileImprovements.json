@@ -1,0 +1,11 @@
+[
+	{ "name": "Well",
+        "food": 3,
+		"happiness": 2,
+		"terrainsCanBeBuiltOn": ["Plains"],
+        "maintenance": 1,
+        "hurryCostModifier": 20,
+        "requiredTech": "Mining"
+	}
+	
+] 

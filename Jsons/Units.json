@@ -1,0 +1,75 @@
+[
+	{
+		"name": "Vityaz",
+		"unitType": "Mounted",
+		"replaces": "Knight",
+		"uniqueTo":"Bohemia",
+		"movement": 2,
+		"strength": 26,
+		"cost": 145,
+		"maintenance": 1
+		"requiredTech": "Civil Service",
+		"requiredResource": "Iron",
+		"obsoleteTech": "Military Science",
+		"uniques": ["Can move after attacking"],
+		"attackSound": "shot",
+		
+	}
+	
+	{
+		"name": "Hoszar",
+		"unitType": "Mounted",
+		"replaces": "Knight",
+		"uniqueTo":"Hungary",
+		"movement": 3,
+		"strength": 23,
+		"cost": 160,
+		"requiredTech": "Chivalry",
+		"requiredResource": "Horses",
+		"obsoleteTech": "Military Science",
+		"uniques": ["All tiles cost 1 movement"]
+		"attackSound": "shot",
+		
+	}
+	
+	{
+		"name": "Colonizer",
+		"unitType": "Melee",
+		"movement": 2,
+		"strength": 13,
+		"cost": 130,
+		"requiredTech": "Civil Service",
+		"obsoleteTech": "Military Science",
+		"uniques": [
+			"All tiles cost 1 movement",
+			"Founds a new city <by consuming this unit>" ]
+	}
+	
+	{
+		"name": "Gusar",
+		"unitType": "Melee",
+		"replaces": "Pikeman",
+		"uniqueTo":"Serbia",
+		"movement": 3,
+		"strength": 18,
+		"cost": 115,
+		"requiredTech": "Civil Service",
+		"obsoleteTech": "Military Science",
+		"uniques": ["Can move after attacking"]
+	}
+	
+	
+	
+	{
+		"name": "Carabinieri",
+		"unitType": "Gunpowder",
+		"replaces": "Great War Infantry",
+		"uniqueTo":"Italy",
+		"movement": 3,
+		"strength": 48,
+		"cost": 305,
+		"requiredTech": "Plastics",
+		"obsoleteTech": "Mobile Tactics",
+		"uniques": ["Can move after attacking"]
+	}
+]
